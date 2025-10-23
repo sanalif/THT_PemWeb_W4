@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio - Ikhsan Alif</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #0d1117;
+      color: #e6edf3;
+      
+    }
+
+    header {
+      text-align: center;
+      padding: 50px 20px;
+      background: linear-gradient(135deg, #0070f3, #00c6ff);
+      color: white;
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #161b22;
+      padding: 10px 0;
+    }
+
+    nav a {
+      color: #e6edf3;
+      margin: 0 20px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #00c6ff;
+    }
+
+    section {
+      max-width: 1000px;
+      margin: 60px auto;
+      padding: 0 20px;
+    }
+
+    .about, .skills, .projects, .contact {
+      background-color: #161b22;
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.4);
+      transition: transform 0.3s;
+    }
+
+    .about:hover, .skills:hover, .projects:hover, .contact:hover {
+      transform: translateY(-5px);
+    }
+
+    .about img {
+      width: 150px;
+      border-radius: 40%;
+      border: 2px solid #00c6ff;
+      display: block;
+      margin: 0 auto 20px;
+    }
+
+    .skills {
+      text-align: center;
+    }
+
+    .skills h2 {
+      margin-bottom: 20px;
+    }
+
+    .skills-list {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+    }
+
+    .skill-item {
+      background: #0d1117;
+      border: 1px solid #00c6ff;
+      border-radius: 10px;
+      padding: 12px 25px;
+      font-weight: 500;
+      color: #00c6ff;
+      transition: all 0.3s ease;
+    }
+
+    .skill-item:hover {
+      background: #00c6ff;
+      color: #0d1117;
+      transform: scale(1.1);
+    }
+
+    /* === PROJECTS === */
+    .projects .card {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .projects .project-item {
+      background: #0d1117;
+      border-radius: 15px;
+      width: 280px;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 0 15px rgba(0,0,0,0.5);
+      transition: all 0.3s ease;
+    }
+
+    .projects .project-item:hover {
+      transform: scale(1.05);
+      border: 1px solid #00c6ff;
+    }
+
+    .projects img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 10px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      background: #161b22;
+      color: #aaa;
+      font-size: 0.9rem;
+      margin-top: 40px;
+    }
+
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1 style="letter-spacing: 2px;">Ikhsan Alif</h1>
+    <p>Mahasiswa Computer Science | Web Developer | UI/UX Enthusiast</p>
+  </header>
+
+  <nav style="padding: 20px;">
+    <a href="#about">Tentang</a>
+    <a href="#skills">Keterampilan</a>
+    <a href="#projects">Proyek</a>
+    <a href="#contact">Kontak</a>
+  </nav>
+
+  <section id="about" class="about">
+    <img src="PP.jpeg" alt="Foto Profil">
+    <h2 style="text-align:center;">Tentang Saya</h2>
+    <p style="text-align: justify; line-height: 1.8;">
+      Halo! Saya <b>Ikhsan Alif</b>, seorang mahasiswa <i>Computer Science</i> yang bersemangat dalam dunia 
+      pengembangan web, desain antarmuka, dan teknologi. Saya suka memecahkan masalah dengan kode 
+      dan menciptakan solusi digital yang estetik dan efisien. Tujuan saya adalah menjadi 
+      seorang developer profesional yang terus berkembang dan berkontribusi dalam inovasi teknologi.
+    </p>
+  </section>
+
+  <section id="skills" class="skills">
+    <h2>Keterampilan</h2>
+    <div class="skills-list">
+      <div class="skill-item">C++</div>
+      <div class="skill-item">Java</div>
+      <div class="skill-item">Python</div>
+      <div class="skill-item">HTML</div>
+      <div class="skill-item">CSS</div>
+      <div class="skill-item">Microsoft Office</div>
+      <div class="skill-item">Canva</div>
+    </div>
+  </section>
+
+  <section id="projects" class="projects">
+    <h2 style="text-align:center;">Proyek Terbaru</h2>
+    <div class="card">
+        <div class="project-item">
+            <img src="chef.png" alt="Web Chef Pro">
+            <h3>Web Chef Pro</h3>
+            <p>
+                Platform resep dan manajemen dapur digital dengan fitur pencarian resep,
+                kalkulator nutrisi, dan tampilan interaktif untuk chef profesional maupun rumahan.
+            </p>
+        </div>
+
+        <div class="project-item">
+            <img src="porto.png" alt="Portfolio Personal">
+            <h3>Portfolio Personal</h3>
+            <p>
+                Website portofolio elegan yang menampilkan profil, karya, dan kontak profesional
+                dengan desain minimalis.
+            </p>
+        </div>  
+
+        <div class="project-item">
+            <h3>Audio Noise Reducer</h3>
+            <p>
+                Project untuk meminimalisir kebisingan audio secara real-time menggunakan
+                algoritma filter digital berbasis Fast Fourier Transform (FFT).
+            </p>
+        </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2 style="text-align:center;">Hubungi Saya</h2>
+    <p style="text-align:center;">Ingin berkolaborasi atau berdiskusi? Silakan hubungi saya melalui:</p>
+    <p style="text-align:center;">
+      <b>Email:</b> <a href="#" style="color:#00c6ff;">ikhsanalif@gmail.com</a> <br>
+      <b>Instagram:</b> <a href="#" style="color:#00c6ff;">@gleam.sann</a> <br>
+      <b>GitHub:</b> <a href="#" style="color:#00c6ff;">github.com/sannurif</a>
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2025 Ikhsan Alif — My Portofolio</p>
+  </footer>
+
+</body>
+</html>
